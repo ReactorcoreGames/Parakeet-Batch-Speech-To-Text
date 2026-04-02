@@ -1,10 +1,17 @@
+
+![para promo1](https://github.com/user-attachments/assets/0de96b5c-01d6-431f-bc2d-56a2a2bfc9d3)
+
 # Parakeet Batch Transcriber
 
 Free, offline batch speech-to-text for Windows. Drop a folder of audio or video files, click Start, and get back text files, subtitles, and more — no internet required after the first setup.
 
 Powered by NVIDIA's Parakeet V3 AI model running entirely on your PC.
 
+**Get it here:** https://reactorcore.itch.io/parakeet-batch-transcriber
+
 ---
+
+<img width="1002" height="972" alt="para screenshot (1)" src="https://github.com/user-attachments/assets/5d883453-370b-40ed-bb5d-949b3bf69903" />
 
 ## What It Does
 
@@ -284,3 +291,8 @@ CPU transcription is slow by design. Enable GPU: in Settings > General, try "Aut
 
 - **Email:** reactorcoregames@gmail.com
 - **Website:** https://reactorcore.itch.io/
+
+---
+
+## Check out everything else I do: 🚀✨
+https://linktr.ee/reactorcore
