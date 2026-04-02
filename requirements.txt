@@ -1,0 +1,23 @@
+# Parakeet Batch Transcriber — Dependencies
+
+# GUI framework
+ttkbootstrap>=1.10.0
+
+# Offline STT engine (Parakeet V3 via ONNX)
+onnx-asr>=0.3.0
+
+# ONNX runtime — Windows only (covers NVIDIA CUDA, AMD/Intel DirectML, and CPU)
+# NOTE: onnxruntime-directml and plain onnxruntime CANNOT coexist in the same environment.
+# For Windows builds (exe distribution), ship onnxruntime-directml only.
+# For Linux/macOS dev installs, replace with: onnxruntime>=1.17.0
+onnxruntime-directml>=1.17.0
+
+# Audio I/O for onnx-asr
+soundfile>=0.12.0
+
+# Speaker diarization (SpeechBrain xvec embeddings — no HuggingFace token needed)
+simple-diarizer>=0.0.5
+speechbrain>=1.0.0
+
+# Build dependency (only needed for creating the .exe)
+pyinstaller>=6.0.0

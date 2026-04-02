@@ -1,0 +1,505 @@
+
+======================================================================
+Application started: 2026-03-31 22:32:37
+Log file: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+======================================================================
+[2026-03-31 22:32:37] Application GUI initializing...
+[2026-03-31 22:32:39] Restored input folder: C:/Users/Mongoose/Desktop/blop
+[2026-03-31 22:32:39] Restored output folder: C:/Users/Mongoose/Desktop/blop/tsr
+[2026-03-31 22:32:39] Application GUI ready
+[2026-03-31 22:32:39] Log file location: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+
+======================================================================
+Application started: 2026-03-31 23:03:38
+Log file: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+======================================================================
+[2026-03-31 23:03:38] Application GUI initializing...
+[2026-03-31 23:03:39] Restored input folder: C:/Users/Mongoose/Desktop/blop
+[2026-03-31 23:03:39] Restored output folder: C:/Users/Mongoose/Desktop/blop/tsr
+[2026-03-31 23:03:39] Application GUI ready
+[2026-03-31 23:03:39] Log file location: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+
+==================================================
+Transcription session started: 2026-03-31 23:08:15
+Input directory: C:/Users/Mongoose/Desktop/blop
+Output directory: C:/Users/Mongoose/Desktop/blop/tsr
+==================================================
+[2026-03-31 23:08:15] Loading Parakeet V3 INT8 model...
+[2026-03-31 23:08:17] Model ready — running on: CPU
+[2026-03-31 23:08:18] Processing state reset completed
+[2026-03-31 23:08:18] Processing: [Hypnosis] Mommy Knows best~.mp3
+[2026-03-31 23:08:18] Duration: 12.2 minutes
+[2026-03-31 23:11:05] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:11:08] [DEBUG] AudioEventDetector: found 1 speech gap(s) in 733.8s audio
+[2026-03-31 23:11:08] [DEBUG]   Gap 1: 0.00s – 0.88s (duration 0.88s)
+[2026-03-31 23:11:11] [DEBUG]   Window 0.00s–0.88s: classified as '[SOUND: quiet, rumbling texture]'
+[2026-03-31 23:11:11] [DEBUG]   → Emitting: '[SOUND: quiet, rumbling texture]' at 0.00s–0.88s
+[2026-03-31 23:11:11] Successfully processed: [Hypnosis] Mommy Knows best~.mp3
+[2026-03-31 23:11:12] Saved JSON to: [Hypnosis] Mommy Knows best~.json
+[2026-03-31 23:11:12] Saved text (with timestamps) to: [Hypnosis] Mommy Knows best~.txt
+[2026-03-31 23:11:12] Saved text (without timestamps) to: [Hypnosis] Mommy Knows best~_(notime).txt
+[2026-03-31 23:11:12] Saved SRT to: [Hypnosis] Mommy Knows best~.srt
+[2026-03-31 23:11:12] Saved WebVTT to: [Hypnosis] Mommy Knows best~.vtt
+[2026-03-31 23:11:12] Processing state reset completed
+[2026-03-31 23:11:12] Processing: Faunts - Lights_are_Always_On.mp3
+[2026-03-31 23:11:12] Duration: 5.8 minutes
+[2026-03-31 23:12:11] Diarization skipped: no speech detected in transcription
+[2026-03-31 23:12:11] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:12:11] [DEBUG] AudioEventDetector: found 1 speech gap(s) in 348.3s audio
+[2026-03-31 23:12:11] [DEBUG]   Gap 1: 0.00s – 348.32s (duration 348.32s)
+[2026-03-31 23:12:11] [DEBUG]   Window 0.00s–10.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:12] [DEBUG]   Window 10.00s–20.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:12] [DEBUG]   Window 20.00s–30.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:13] [DEBUG]   Window 30.00s–40.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:13] [DEBUG]   Window 40.00s–50.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:13] [DEBUG]   Window 50.00s–60.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:14] [DEBUG]   Window 60.00s–70.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:14] [DEBUG]   Window 70.00s–80.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:15] [DEBUG]   Window 80.00s–90.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:15] [DEBUG]   Window 90.00s–100.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:15] [DEBUG]   Window 100.00s–110.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:16] [DEBUG]   Window 110.00s–120.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:16] [DEBUG]   Window 120.00s–130.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:17] [DEBUG]   Window 130.00s–140.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:17] [DEBUG]   Window 140.00s–150.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:17] [DEBUG]   Window 150.00s–160.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:18] [DEBUG]   Window 160.00s–170.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:18] [DEBUG]   Window 170.00s–180.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:19] [DEBUG]   Window 180.00s–190.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:19] [DEBUG]   Window 190.00s–200.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:19] [DEBUG]   Window 200.00s–210.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:20] [DEBUG]   Window 210.00s–220.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:20] [DEBUG]   Window 220.00s–230.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:21] [DEBUG]   Window 230.00s–240.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:21] [DEBUG]   Window 240.00s–250.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:22] [DEBUG]   Window 250.00s–260.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:22] [DEBUG]   Window 260.00s–270.00s: classified as '[MUSIC: loud, continuous]'
+[2026-03-31 23:12:22] [DEBUG]   Window 270.00s–280.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:23] [DEBUG]   Window 280.00s–290.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:23] [DEBUG]   Window 290.00s–300.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:24] [DEBUG]   Window 300.00s–310.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:24] [DEBUG]   Window 310.00s–320.00s: classified as '[MUSIC: loud, continuous]'
+[2026-03-31 23:12:24] [DEBUG]   Window 320.00s–330.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:25] [DEBUG]   Window 330.00s–340.00s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:25] [DEBUG]   Window 340.00s–348.32s: classified as '[MUSIC: moderate, continuous]'
+[2026-03-31 23:12:25] [DEBUG]   → Emitting: '[MUSIC: moderate, continuous]' at 0.00s–348.32s
+[2026-03-31 23:12:25] Successfully processed: Faunts - Lights_are_Always_On.mp3
+[2026-03-31 23:12:26] Saved JSON to: Faunts - Lights_are_Always_On.json
+[2026-03-31 23:12:26] Saved text (with timestamps) to: Faunts - Lights_are_Always_On.txt
+[2026-03-31 23:12:26] Saved text (without timestamps) to: Faunts - Lights_are_Always_On_(notime).txt
+[2026-03-31 23:12:26] Saved SRT to: Faunts - Lights_are_Always_On.srt
+[2026-03-31 23:12:26] Saved WebVTT to: Faunts - Lights_are_Always_On.vtt
+[2026-03-31 23:12:26] Processing state reset completed
+[2026-03-31 23:12:26] Processing: freesound_community-narrated-one-minute-soundwalk-66907.mp3
+[2026-03-31 23:12:26] Duration: 1.0 minutes
+[2026-03-31 23:12:35] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:12:35] [DEBUG] AudioEventDetector: found 1 speech gap(s) in 60.0s audio
+[2026-03-31 23:12:35] [DEBUG]   Gap 1: 0.00s – 2.88s (duration 2.88s)
+[2026-03-31 23:12:35] [DEBUG]   Window 0.00s–2.00s: classified as '[SILENCE 2.0s]'
+[2026-03-31 23:12:35] [DEBUG]   Window 2.00s–2.88s: classified as '[SILENCE 0.9s]'
+[2026-03-31 23:12:35] Successfully processed: freesound_community-narrated-one-minute-soundwalk-66907.mp3
+[2026-03-31 23:12:35] Saved JSON to: freesound_community-narrated-one-minute-soundwalk-66907.json
+[2026-03-31 23:12:35] Saved text (with timestamps) to: freesound_community-narrated-one-minute-soundwalk-66907.txt
+[2026-03-31 23:12:35] Saved text (without timestamps) to: freesound_community-narrated-one-minute-soundwalk-66907_(notime).txt
+[2026-03-31 23:12:35] Saved SRT to: freesound_community-narrated-one-minute-soundwalk-66907.srt
+[2026-03-31 23:12:35] Saved WebVTT to: freesound_community-narrated-one-minute-soundwalk-66907.vtt
+[2026-03-31 23:12:35] Processing state reset completed
+[2026-03-31 23:12:35] Processing: freesound_community-pouring-a-monster-mega-energy-drink-32479.mp3
+[2026-03-31 23:12:36] Duration: 0.8 minutes
+[2026-03-31 23:12:42] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:12:42] [DEBUG] AudioEventDetector: found 1 speech gap(s) in 46.7s audio
+[2026-03-31 23:12:42] [DEBUG]   Gap 1: 0.00s – 0.80s (duration 0.80s)
+[2026-03-31 23:12:42] [DEBUG]   Window 0.00s–0.80s: classified as '[SILENCE 0.8s]'
+[2026-03-31 23:12:42] Successfully processed: freesound_community-pouring-a-monster-mega-energy-drink-32479.mp3
+[2026-03-31 23:12:43] Saved JSON to: freesound_community-pouring-a-monster-mega-energy-drink-32479.json
+[2026-03-31 23:12:43] Saved text (with timestamps) to: freesound_community-pouring-a-monster-mega-energy-drink-32479.txt
+[2026-03-31 23:12:43] Saved text (without timestamps) to: freesound_community-pouring-a-monster-mega-energy-drink-32479_(notime).txt
+[2026-03-31 23:12:43] Saved SRT to: freesound_community-pouring-a-monster-mega-energy-drink-32479.srt
+[2026-03-31 23:12:43] Saved WebVTT to: freesound_community-pouring-a-monster-mega-energy-drink-32479.vtt
+[2026-03-31 23:12:43] Processing state reset completed
+[2026-03-31 23:12:43] Processing: freesound_community-terence-soundwalk-2-66924.mp3
+[2026-03-31 23:12:43] Duration: 1.0 minutes
+[2026-03-31 23:12:52] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:12:52] [DEBUG] AudioEventDetector: found 1 speech gap(s) in 60.0s audio
+[2026-03-31 23:12:52] [DEBUG]   Gap 1: 0.00s – 1.20s (duration 1.20s)
+[2026-03-31 23:12:52] [DEBUG]   Window 0.00s–1.20s: classified as '[SILENCE 1.2s]'
+[2026-03-31 23:12:52] Successfully processed: freesound_community-terence-soundwalk-2-66924.mp3
+[2026-03-31 23:12:53] Saved JSON to: freesound_community-terence-soundwalk-2-66924.json
+[2026-03-31 23:12:53] Saved text (with timestamps) to: freesound_community-terence-soundwalk-2-66924.txt
+[2026-03-31 23:12:53] Saved text (without timestamps) to: freesound_community-terence-soundwalk-2-66924_(notime).txt
+[2026-03-31 23:12:53] Saved SRT to: freesound_community-terence-soundwalk-2-66924.srt
+[2026-03-31 23:12:53] Saved WebVTT to: freesound_community-terence-soundwalk-2-66924.vtt
+[2026-03-31 23:12:53] Processing state reset completed
+[2026-03-31 23:12:53] Processing: freesound_community-the-freesound-blog-community-update-december-2019-57877.mp3
+[2026-03-31 23:12:53] Duration: 1.9 minutes
+[2026-03-31 23:13:12] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:13:12] [DEBUG] AudioEventDetector: found 1 speech gap(s) in 111.4s audio
+[2026-03-31 23:13:12] [DEBUG]   Gap 1: 0.00s – 0.24s (duration 0.24s)
+[2026-03-31 23:13:12] [DEBUG]   Window 0.00s–0.24s: no event (below min_duration or silence)
+[2026-03-31 23:13:12] Successfully processed: freesound_community-the-freesound-blog-community-update-december-2019-57877.mp3
+[2026-03-31 23:13:12] Saved JSON to: freesound_community-the-freesound-blog-community-update-december-2019-57877.json
+[2026-03-31 23:13:12] Saved text (with timestamps) to: freesound_community-the-freesound-blog-community-update-december-2019-57877.txt
+[2026-03-31 23:13:12] Saved text (without timestamps) to: freesound_community-the-freesound-blog-community-update-december-2019-57877_(notime).txt
+[2026-03-31 23:13:12] Saved SRT to: freesound_community-the-freesound-blog-community-update-december-2019-57877.srt
+[2026-03-31 23:13:12] Saved WebVTT to: freesound_community-the-freesound-blog-community-update-december-2019-57877.vtt
+[2026-03-31 23:13:13] Processing state reset completed
+[2026-03-31 23:13:13] Processing: future 2099 immortality ai vid.mp4
+[2026-03-31 23:13:13] Duration: 1.9 minutes
+[2026-03-31 23:13:30] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:13:30] [DEBUG] AudioEventDetector: found 1 speech gap(s) in 111.9s audio
+[2026-03-31 23:13:30] [DEBUG]   Gap 1: 0.00s – 7.84s (duration 7.84s)
+[2026-03-31 23:13:30] [DEBUG]   Window 0.00s–2.00s: classified as '[SOUND: moderate, rumbling texture]'
+[2026-03-31 23:13:31] [DEBUG]   Window 2.00s–4.00s: classified as '[SOUND: moderate, rumbling texture]'
+[2026-03-31 23:13:31] [DEBUG]   Window 4.00s–6.00s: classified as '[SOUND: moderate, rumbling texture]'
+[2026-03-31 23:13:31] [DEBUG]   Window 6.00s–7.84s: classified as '[SOUND: moderate, rumbling texture]'
+[2026-03-31 23:13:31] [DEBUG]   → Emitting: '[SOUND: moderate, rumbling texture]' at 0.00s–7.84s
+[2026-03-31 23:13:31] Successfully processed: future 2099 immortality ai vid.mp4
+[2026-03-31 23:13:31] Saved JSON to: future 2099 immortality ai vid.json
+[2026-03-31 23:13:31] Saved text (with timestamps) to: future 2099 immortality ai vid.txt
+[2026-03-31 23:13:31] Saved text (without timestamps) to: future 2099 immortality ai vid_(notime).txt
+[2026-03-31 23:13:31] Saved SRT to: future 2099 immortality ai vid.srt
+[2026-03-31 23:13:31] Saved WebVTT to: future 2099 immortality ai vid.vtt
+[2026-03-31 23:13:32] Processing state reset completed
+[2026-03-31 23:13:32] Processing: Lady Surrender Cum Loop.mp3
+[2026-03-31 23:13:32] Duration: 5.7 minutes
+[2026-03-31 23:14:39] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:14:39] [DEBUG] AudioEventDetector: found 2 speech gap(s) in 344.1s audio
+[2026-03-31 23:14:39] [DEBUG]   Gap 1: 0.00s – 0.16s (duration 0.16s)
+[2026-03-31 23:14:39] [DEBUG]   Gap 2: 300.00s – 304.36s (duration 4.36s)
+[2026-03-31 23:14:39] [DEBUG]   Window 0.00s–0.16s: no event (below min_duration or silence)
+[2026-03-31 23:14:39] [DEBUG]   Window 300.00s–302.00s: classified as '[SILENCE 2.0s]'
+[2026-03-31 23:14:39] [DEBUG]   Window 302.00s–304.00s: classified as '[SILENCE 2.0s]'
+[2026-03-31 23:14:39] [DEBUG]   Window 304.00s–304.36s: classified as '[SILENCE 0.4s]'
+[2026-03-31 23:14:39] Successfully processed: Lady Surrender Cum Loop.mp3
+[2026-03-31 23:14:39] Saved JSON to: Lady Surrender Cum Loop.json
+[2026-03-31 23:14:39] Saved text (with timestamps) to: Lady Surrender Cum Loop.txt
+[2026-03-31 23:14:39] Saved text (without timestamps) to: Lady Surrender Cum Loop_(notime).txt
+[2026-03-31 23:14:39] Saved SRT to: Lady Surrender Cum Loop.srt
+[2026-03-31 23:14:39] Saved WebVTT to: Lady Surrender Cum Loop.vtt
+[2026-03-31 23:14:39] Processing state reset completed
+[2026-03-31 23:14:39] Processing: Queen_Sitra Deeper with Every Snap.mp3
+[2026-03-31 23:14:40] Duration: 12.2 minutes
+[2026-03-31 23:17:01] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:17:01] [DEBUG] AudioEventDetector: found 1 speech gap(s) in 729.4s audio
+[2026-03-31 23:17:01] [DEBUG]   Gap 1: 0.00s – 8.64s (duration 8.64s)
+[2026-03-31 23:17:01] [DEBUG]   Window 0.00s–2.00s: classified as '[SOUND: moderate, deep texture]'
+[2026-03-31 23:17:01] [DEBUG]   Window 2.00s–4.00s: classified as '[SOUND: moderate, rumbling texture]'
+[2026-03-31 23:17:01] [DEBUG]   Window 4.00s–6.00s: classified as '[SILENCE 2.0s]'
+[2026-03-31 23:17:01] [DEBUG]   Window 6.00s–8.00s: classified as '[SOUND: quiet, deep texture]'
+[2026-03-31 23:17:01] [DEBUG]   Window 8.00s–8.64s: classified as '[SILENCE 0.6s]'
+[2026-03-31 23:17:01] [DEBUG]   → Emitting: '[SOUND: moderate, deep texture]' at 0.00s–8.00s
+[2026-03-31 23:17:01] Successfully processed: Queen_Sitra Deeper with Every Snap.mp3
+[2026-03-31 23:17:01] Saved JSON to: Queen_Sitra Deeper with Every Snap.json
+[2026-03-31 23:17:02] Saved text (with timestamps) to: Queen_Sitra Deeper with Every Snap.txt
+[2026-03-31 23:17:02] Saved text (without timestamps) to: Queen_Sitra Deeper with Every Snap_(notime).txt
+[2026-03-31 23:17:02] Saved SRT to: Queen_Sitra Deeper with Every Snap.srt
+[2026-03-31 23:17:02] Saved WebVTT to: Queen_Sitra Deeper with Every Snap.vtt
+[2026-03-31 23:17:02] Processing state reset completed
+[2026-03-31 23:17:02] Processing: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).mp3
+[2026-03-31 23:17:02] Duration: 15.1 minutes
+[2026-03-31 23:20:10] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:20:10] [DEBUG] AudioEventDetector: found 1 speech gap(s) in 903.5s audio
+[2026-03-31 23:20:10] [DEBUG]   Gap 1: 0.00s – 6.32s (duration 6.32s)
+[2026-03-31 23:20:10] [DEBUG]   Window 0.00s–2.00s: classified as '[SOUND: moderate, rough texture]'
+[2026-03-31 23:20:11] [DEBUG]   Window 2.00s–4.00s: classified as '[SOUND: moderate, hissing texture]'
+[2026-03-31 23:20:11] [DEBUG]   Window 4.00s–6.00s: classified as '[SILENCE 2.0s]'
+[2026-03-31 23:20:11] [DEBUG]   Window 6.00s–6.32s: classified as '[SILENCE 0.3s]'
+[2026-03-31 23:20:11] [DEBUG]   → Emitting: '[SOUND: moderate, rough texture]' at 0.00s–4.00s
+[2026-03-31 23:20:11] Successfully processed: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).mp3
+[2026-03-31 23:20:11] Saved JSON to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).json
+[2026-03-31 23:20:11] Saved text (with timestamps) to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).txt
+[2026-03-31 23:20:11] Saved text (without timestamps) to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!)_(notime).txt
+[2026-03-31 23:20:11] Saved SRT to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).srt
+[2026-03-31 23:20:11] Saved WebVTT to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).vtt
+[2026-03-31 23:20:11] Processing state reset completed
+[2026-03-31 23:20:11] Processing: tmpetuqzqdm.mp3
+[2026-03-31 23:20:12] Duration: 7.7 minutes
+[2026-03-31 23:21:41] [DEBUG] AudioEventDetector: sensitivity=high (scale=1.50), min_duration=300ms, silence_threshold=-40.0dB
+[2026-03-31 23:21:41] [DEBUG] AudioEventDetector: found 0 speech gap(s) in 463.7s audio
+[2026-03-31 23:21:41] Successfully processed: tmpetuqzqdm.mp3
+[2026-03-31 23:21:41] Saved JSON to: tmpetuqzqdm.json
+[2026-03-31 23:21:41] Saved text (with timestamps) to: tmpetuqzqdm.txt
+[2026-03-31 23:21:41] Saved text (without timestamps) to: tmpetuqzqdm_(notime).txt
+[2026-03-31 23:21:41] Saved SRT to: tmpetuqzqdm.srt
+[2026-03-31 23:21:41] Saved WebVTT to: tmpetuqzqdm.vtt
+
+======================================================================
+Application started: 2026-04-01 01:02:33
+Log file: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+======================================================================
+[2026-04-01 01:02:33] Application GUI initializing...
+[2026-04-01 01:02:34] Restored input folder: C:/Users/Mongoose/Desktop/blop
+[2026-04-01 01:02:34] Restored output folder: C:/Users/Mongoose/Desktop/blop/tsr
+[2026-04-01 01:02:34] Application GUI ready
+[2026-04-01 01:02:34] Log file location: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+
+======================================================================
+Application started: 2026-04-01 01:50:50
+Log file: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+======================================================================
+[2026-04-01 01:50:50] Application GUI initializing...
+[2026-04-01 01:50:51] Restored input folder: C:/Users/Mongoose/Desktop/blop
+[2026-04-01 01:50:51] Restored output folder: C:/Users/Mongoose/Desktop/blop/tsr
+[2026-04-01 01:50:51] Application GUI ready
+[2026-04-01 01:50:51] Log file location: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+
+======================================================================
+Application started: 2026-04-01 21:53:58
+Log file: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+======================================================================
+[2026-04-01 21:53:58] Application GUI initializing...
+[2026-04-01 21:54:00] Restored input folder: C:/Users/Mongoose/Desktop/blop
+[2026-04-01 21:54:00] Restored output folder: C:/Users/Mongoose/Desktop/blop/tsr
+[2026-04-01 21:54:00] Application GUI ready
+[2026-04-01 21:54:00] Log file location: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+
+==================================================
+Transcription session started: 2026-04-01 23:03:38
+Input directory: C:/Users/Mongoose/Desktop/blop
+Output directory: C:/Users/Mongoose/Desktop/blop/tsr
+==================================================
+[2026-04-01 23:03:38] Loading Parakeet V3 INT8 model...
+[2026-04-01 23:03:41] Model ready — running on: CPU
+[2026-04-01 23:03:41] Processing state reset completed
+[2026-04-01 23:03:41] Processing: [Hypnosis] Mommy Knows best~.mp3
+[2026-04-01 23:03:41] Duration: 12.2 minutes
+[2026-04-01 23:05:36] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:05:36] Successfully processed: [Hypnosis] Mommy Knows best~.mp3
+[2026-04-01 23:05:37] Saved JSON to: [Hypnosis] Mommy Knows best~.json
+[2026-04-01 23:05:37] Saved text (with timestamps) to: [Hypnosis] Mommy Knows best~.txt
+[2026-04-01 23:05:37] Saved text (without timestamps) to: [Hypnosis] Mommy Knows best~_(notime).txt
+[2026-04-01 23:05:37] Saved SRT to: [Hypnosis] Mommy Knows best~.srt
+[2026-04-01 23:05:37] Saved WebVTT to: [Hypnosis] Mommy Knows best~.vtt
+[2026-04-01 23:05:37] Processing state reset completed
+[2026-04-01 23:05:37] Processing: Faunts - Lights_are_Always_On.mp3
+[2026-04-01 23:05:37] Duration: 5.8 minutes
+[2026-04-01 23:06:17] Diarization skipped: no speech detected in transcription
+[2026-04-01 23:06:17] Successfully processed: Faunts - Lights_are_Always_On.mp3
+[2026-04-01 23:06:17] Saved JSON to: Faunts - Lights_are_Always_On.json
+[2026-04-01 23:06:17] Saved text (with timestamps) to: Faunts - Lights_are_Always_On.txt
+[2026-04-01 23:06:17] Saved text (without timestamps) to: Faunts - Lights_are_Always_On_(notime).txt
+[2026-04-01 23:06:18] Processing state reset completed
+[2026-04-01 23:06:18] Processing: freesound_community-narrated-one-minute-soundwalk-66907.mp3
+[2026-04-01 23:06:18] Duration: 1.0 minutes
+[2026-04-01 23:06:24] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:06:24] Successfully processed: freesound_community-narrated-one-minute-soundwalk-66907.mp3
+[2026-04-01 23:06:24] Saved JSON to: freesound_community-narrated-one-minute-soundwalk-66907.json
+[2026-04-01 23:06:24] Saved text (with timestamps) to: freesound_community-narrated-one-minute-soundwalk-66907.txt
+[2026-04-01 23:06:24] Saved text (without timestamps) to: freesound_community-narrated-one-minute-soundwalk-66907_(notime).txt
+[2026-04-01 23:06:24] Saved SRT to: freesound_community-narrated-one-minute-soundwalk-66907.srt
+[2026-04-01 23:06:24] Saved WebVTT to: freesound_community-narrated-one-minute-soundwalk-66907.vtt
+[2026-04-01 23:06:25] Processing state reset completed
+[2026-04-01 23:06:25] Processing: freesound_community-pouring-a-monster-mega-energy-drink-32479.mp3
+[2026-04-01 23:06:25] Duration: 0.8 minutes
+[2026-04-01 23:06:30] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:06:30] Successfully processed: freesound_community-pouring-a-monster-mega-energy-drink-32479.mp3
+[2026-04-01 23:06:30] Saved JSON to: freesound_community-pouring-a-monster-mega-energy-drink-32479.json
+[2026-04-01 23:06:30] Saved text (with timestamps) to: freesound_community-pouring-a-monster-mega-energy-drink-32479.txt
+[2026-04-01 23:06:30] Saved text (without timestamps) to: freesound_community-pouring-a-monster-mega-energy-drink-32479_(notime).txt
+[2026-04-01 23:06:30] Saved SRT to: freesound_community-pouring-a-monster-mega-energy-drink-32479.srt
+[2026-04-01 23:06:30] Saved WebVTT to: freesound_community-pouring-a-monster-mega-energy-drink-32479.vtt
+[2026-04-01 23:06:31] Processing state reset completed
+[2026-04-01 23:06:31] Processing: freesound_community-terence-soundwalk-2-66924.mp3
+[2026-04-01 23:06:31] Duration: 1.0 minutes
+[2026-04-01 23:06:37] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:06:37] Successfully processed: freesound_community-terence-soundwalk-2-66924.mp3
+[2026-04-01 23:06:37] Saved JSON to: freesound_community-terence-soundwalk-2-66924.json
+[2026-04-01 23:06:37] Saved text (with timestamps) to: freesound_community-terence-soundwalk-2-66924.txt
+[2026-04-01 23:06:37] Saved text (without timestamps) to: freesound_community-terence-soundwalk-2-66924_(notime).txt
+[2026-04-01 23:06:37] Saved SRT to: freesound_community-terence-soundwalk-2-66924.srt
+[2026-04-01 23:06:37] Saved WebVTT to: freesound_community-terence-soundwalk-2-66924.vtt
+[2026-04-01 23:06:38] Processing state reset completed
+[2026-04-01 23:06:38] Processing: freesound_community-the-freesound-blog-community-update-december-2019-57877.mp3
+[2026-04-01 23:06:38] Duration: 1.9 minutes
+[2026-04-01 23:06:50] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:06:50] Successfully processed: freesound_community-the-freesound-blog-community-update-december-2019-57877.mp3
+[2026-04-01 23:06:50] Saved JSON to: freesound_community-the-freesound-blog-community-update-december-2019-57877.json
+[2026-04-01 23:06:50] Saved text (with timestamps) to: freesound_community-the-freesound-blog-community-update-december-2019-57877.txt
+[2026-04-01 23:06:50] Saved text (without timestamps) to: freesound_community-the-freesound-blog-community-update-december-2019-57877_(notime).txt
+[2026-04-01 23:06:50] Saved SRT to: freesound_community-the-freesound-blog-community-update-december-2019-57877.srt
+[2026-04-01 23:06:50] Saved WebVTT to: freesound_community-the-freesound-blog-community-update-december-2019-57877.vtt
+[2026-04-01 23:06:51] Processing state reset completed
+[2026-04-01 23:06:51] Processing: future 2099 immortality ai vid.mp4
+[2026-04-01 23:06:51] Duration: 1.9 minutes
+[2026-04-01 23:07:03] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:07:03] Successfully processed: future 2099 immortality ai vid.mp4
+[2026-04-01 23:07:03] Saved JSON to: future 2099 immortality ai vid.json
+[2026-04-01 23:07:03] Saved text (with timestamps) to: future 2099 immortality ai vid.txt
+[2026-04-01 23:07:03] Saved text (without timestamps) to: future 2099 immortality ai vid_(notime).txt
+[2026-04-01 23:07:03] Saved SRT to: future 2099 immortality ai vid.srt
+[2026-04-01 23:07:03] Saved WebVTT to: future 2099 immortality ai vid.vtt
+[2026-04-01 23:07:03] Processing state reset completed
+[2026-04-01 23:07:03] Processing: Lady Surrender Cum Loop.mp3
+[2026-04-01 23:07:04] Duration: 5.7 minutes
+[2026-04-01 23:07:50] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:07:50] Successfully processed: Lady Surrender Cum Loop.mp3
+[2026-04-01 23:07:50] Saved JSON to: Lady Surrender Cum Loop.json
+[2026-04-01 23:07:50] Saved text (with timestamps) to: Lady Surrender Cum Loop.txt
+[2026-04-01 23:07:50] Saved text (without timestamps) to: Lady Surrender Cum Loop_(notime).txt
+[2026-04-01 23:07:50] Saved SRT to: Lady Surrender Cum Loop.srt
+[2026-04-01 23:07:50] Saved WebVTT to: Lady Surrender Cum Loop.vtt
+[2026-04-01 23:07:50] Processing state reset completed
+[2026-04-01 23:07:50] Processing: Queen_Sitra Deeper with Every Snap.mp3
+[2026-04-01 23:07:51] Duration: 12.2 minutes
+[2026-04-01 23:09:31] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:09:31] Successfully processed: Queen_Sitra Deeper with Every Snap.mp3
+[2026-04-01 23:09:31] Saved JSON to: Queen_Sitra Deeper with Every Snap.json
+[2026-04-01 23:09:31] Saved text (with timestamps) to: Queen_Sitra Deeper with Every Snap.txt
+[2026-04-01 23:09:31] Saved text (without timestamps) to: Queen_Sitra Deeper with Every Snap_(notime).txt
+[2026-04-01 23:09:31] Saved SRT to: Queen_Sitra Deeper with Every Snap.srt
+[2026-04-01 23:09:31] Saved WebVTT to: Queen_Sitra Deeper with Every Snap.vtt
+[2026-04-01 23:09:32] Processing state reset completed
+[2026-04-01 23:09:32] Processing: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).mp3
+[2026-04-01 23:09:32] Duration: 15.1 minutes
+[2026-04-01 23:11:43] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:11:43] Successfully processed: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).mp3
+[2026-04-01 23:11:44] Saved JSON to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).json
+[2026-04-01 23:11:44] Saved text (with timestamps) to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).txt
+[2026-04-01 23:11:44] Saved text (without timestamps) to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!)_(notime).txt
+[2026-04-01 23:11:44] Saved SRT to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).srt
+[2026-04-01 23:11:44] Saved WebVTT to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).vtt
+[2026-04-01 23:11:44] Processing state reset completed
+[2026-04-01 23:11:44] Processing: tmpetuqzqdm.mp3
+[2026-04-01 23:11:44] Duration: 7.7 minutes
+[2026-04-01 23:12:49] Diarization failed (continuing without speaker labels): AgglomerativeClustering.__init__() got an unexpected keyword argument 'affinity'
+[2026-04-01 23:12:49] Successfully processed: tmpetuqzqdm.mp3
+[2026-04-01 23:12:50] Saved JSON to: tmpetuqzqdm.json
+[2026-04-01 23:12:50] Saved text (with timestamps) to: tmpetuqzqdm.txt
+[2026-04-01 23:12:50] Saved text (without timestamps) to: tmpetuqzqdm_(notime).txt
+[2026-04-01 23:12:50] Saved SRT to: tmpetuqzqdm.srt
+[2026-04-01 23:12:50] Saved WebVTT to: tmpetuqzqdm.vtt
+[2026-04-01 23:41:14] Input folder selected: C:/Users/Mongoose/Desktop/blop
+
+======================================================================
+Application started: 2026-04-01 23:41:22
+Log file: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+======================================================================
+[2026-04-01 23:41:22] Application GUI initializing...
+[2026-04-01 23:41:23] Restored input folder: C:/Users/Mongoose/Desktop/blop
+[2026-04-01 23:41:23] Restored output folder: C:/Users/Mongoose/Desktop/blop/tsr
+[2026-04-01 23:41:23] Application GUI ready
+[2026-04-01 23:41:23] Log file location: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+
+==================================================
+Transcription session started: 2026-04-01 23:41:35
+Input directory: C:/Users/Mongoose/Desktop/blop
+Output directory: C:/Users/Mongoose/Desktop/blop/tsr
+==================================================
+[2026-04-01 23:41:35] Loading Parakeet V3 INT8 model...
+[2026-04-01 23:41:38] Model ready — running on: CPU
+[2026-04-01 23:41:38] Processing state reset completed
+[2026-04-01 23:41:38] Processing: freesound_community-narrated-one-minute-soundwalk-66907.mp3
+[2026-04-01 23:41:38] Duration: 1.0 minutes
+[2026-04-01 23:41:49] Successfully processed: freesound_community-narrated-one-minute-soundwalk-66907.mp3
+[2026-04-01 23:41:49] Saved JSON to: freesound_community-narrated-one-minute-soundwalk-66907.json
+[2026-04-01 23:41:49] Saved text (with timestamps) to: freesound_community-narrated-one-minute-soundwalk-66907.txt
+[2026-04-01 23:41:49] Saved text (without timestamps) to: freesound_community-narrated-one-minute-soundwalk-66907_(notime).txt
+[2026-04-01 23:41:49] Saved SRT to: freesound_community-narrated-one-minute-soundwalk-66907.srt
+[2026-04-01 23:41:49] Saved WebVTT to: freesound_community-narrated-one-minute-soundwalk-66907.vtt
+
+==================================================
+Transcription session started: 2026-04-01 23:43:42
+Input directory: C:/Users/Mongoose/Desktop/blop
+Output directory: C:/Users/Mongoose/Desktop/blop/tsr
+==================================================
+[2026-04-01 23:43:42] Loading Parakeet V3 INT8 model...
+[2026-04-01 23:43:44] Model ready — running on: CPU
+[2026-04-01 23:43:44] Skipping freesound_community-narrated-one-minute-soundwalk-66907.mp3 (already transcribed)
+[2026-04-01 23:43:45] Processing state reset completed
+[2026-04-01 23:43:45] Processing: [Hypnosis] Mommy Knows best~.mp3
+[2026-04-01 23:43:45] Duration: 12.2 minutes
+[2026-04-01 23:46:04] Successfully processed: [Hypnosis] Mommy Knows best~.mp3
+[2026-04-01 23:46:04] Saved JSON to: [Hypnosis] Mommy Knows best~.json
+[2026-04-01 23:46:04] Saved text (with timestamps) to: [Hypnosis] Mommy Knows best~.txt
+[2026-04-01 23:46:04] Saved text (without timestamps) to: [Hypnosis] Mommy Knows best~_(notime).txt
+[2026-04-01 23:46:04] Saved SRT to: [Hypnosis] Mommy Knows best~.srt
+[2026-04-01 23:46:04] Saved WebVTT to: [Hypnosis] Mommy Knows best~.vtt
+[2026-04-01 23:46:05] Processing state reset completed
+[2026-04-01 23:46:05] Processing: Faunts - Lights_are_Always_On.mp3
+[2026-04-01 23:46:05] Duration: 5.8 minutes
+[2026-04-01 23:46:56] Diarization skipped: no speech detected in transcription
+[2026-04-01 23:46:56] Successfully processed: Faunts - Lights_are_Always_On.mp3
+[2026-04-01 23:46:56] Saved JSON to: Faunts - Lights_are_Always_On.json
+[2026-04-01 23:46:56] Saved text (with timestamps) to: Faunts - Lights_are_Always_On.txt
+[2026-04-01 23:46:56] Saved text (without timestamps) to: Faunts - Lights_are_Always_On_(notime).txt
+[2026-04-01 23:46:57] Processing state reset completed
+[2026-04-01 23:46:57] Processing: future 2099 immortality ai vid.mp4
+[2026-04-01 23:46:57] Duration: 1.9 minutes
+[2026-04-01 23:47:12] Successfully processed: future 2099 immortality ai vid.mp4
+[2026-04-01 23:47:13] Saved JSON to: future 2099 immortality ai vid.json
+[2026-04-01 23:47:13] Saved text (with timestamps) to: future 2099 immortality ai vid.txt
+[2026-04-01 23:47:13] Saved text (without timestamps) to: future 2099 immortality ai vid_(notime).txt
+[2026-04-01 23:47:13] Saved SRT to: future 2099 immortality ai vid.srt
+[2026-04-01 23:47:13] Saved WebVTT to: future 2099 immortality ai vid.vtt
+
+==================================================
+Transcription session started: 2026-04-02 00:11:27
+Input directory: C:/Users/Mongoose/Desktop/blop
+Output directory: C:/Users/Mongoose/Desktop/blop/tsr
+==================================================
+[2026-04-02 00:11:27] Loading Parakeet V3 INT8 model...
+[2026-04-02 00:11:29] Model ready — running on: CPU
+[2026-04-02 00:11:30] Processing state reset completed
+[2026-04-02 00:11:30] Processing: Lady Surrender Cum Loop.mp3
+[2026-04-02 00:11:30] Duration: 5.7 minutes
+[2026-04-02 00:12:33] Successfully processed: Lady Surrender Cum Loop.mp3
+[2026-04-02 00:12:33] Saved JSON to: Lady Surrender Cum Loop.json
+[2026-04-02 00:12:33] Saved text (with timestamps) to: Lady Surrender Cum Loop.txt
+[2026-04-02 00:12:33] Saved text (without timestamps) to: Lady Surrender Cum Loop_(notime).txt
+[2026-04-02 00:12:33] Saved SRT to: Lady Surrender Cum Loop.srt
+[2026-04-02 00:12:33] Saved WebVTT to: Lady Surrender Cum Loop.vtt
+[2026-04-02 00:12:33] Processing state reset completed
+[2026-04-02 00:12:33] Processing: Queen_Sitra Deeper with Every Snap.mp3
+[2026-04-02 00:12:34] Duration: 12.2 minutes
+[2026-04-02 00:14:56] Successfully processed: Queen_Sitra Deeper with Every Snap.mp3
+[2026-04-02 00:14:56] Saved JSON to: Queen_Sitra Deeper with Every Snap.json
+[2026-04-02 00:14:56] Saved text (with timestamps) to: Queen_Sitra Deeper with Every Snap.txt
+[2026-04-02 00:14:56] Saved text (without timestamps) to: Queen_Sitra Deeper with Every Snap_(notime).txt
+[2026-04-02 00:14:56] Saved SRT to: Queen_Sitra Deeper with Every Snap.srt
+[2026-04-02 00:14:56] Saved WebVTT to: Queen_Sitra Deeper with Every Snap.vtt
+[2026-04-02 00:14:56] Processing state reset completed
+[2026-04-02 00:14:56] Processing: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).mp3
+[2026-04-02 00:14:57] Duration: 15.1 minutes
+[2026-04-02 00:18:04] Successfully processed: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).mp3
+[2026-04-02 00:18:04] Saved JSON to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).json
+[2026-04-02 00:18:04] Saved text (with timestamps) to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).txt
+[2026-04-02 00:18:04] Saved text (without timestamps) to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!)_(notime).txt
+[2026-04-02 00:18:04] Saved SRT to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).srt
+[2026-04-02 00:18:04] Saved WebVTT to: The 70-150 Lever Action Rifle (The BIGGEST Lever Action EVER !!!).vtt
+[2026-04-02 00:18:05] Processing state reset completed
+[2026-04-02 00:18:05] Processing: tmpetuqzqdm.mp3
+[2026-04-02 00:18:05] Duration: 7.7 minutes
+[2026-04-02 00:19:33] Successfully processed: tmpetuqzqdm.mp3
+[2026-04-02 00:19:33] Saved JSON to: tmpetuqzqdm.json
+[2026-04-02 00:19:33] Saved text (with timestamps) to: tmpetuqzqdm.txt
+[2026-04-02 00:19:33] Saved text (without timestamps) to: tmpetuqzqdm_(notime).txt
+[2026-04-02 00:19:33] Saved SRT to: tmpetuqzqdm.srt
+[2026-04-02 00:19:33] Saved WebVTT to: tmpetuqzqdm.vtt
+
+======================================================================
+Application started: 2026-04-02 01:02:44
+Log file: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+======================================================================
+[2026-04-02 01:02:44] Application GUI initializing...
+[2026-04-02 01:02:45] Restored input folder: C:/Users/Mongoose/Desktop/blop
+[2026-04-02 01:02:45] Restored output folder: C:/Users/Mongoose/Desktop/blop/tsr
+[2026-04-02 01:02:45] Application GUI ready
+[2026-04-02 01:02:45] Log file location: C:\ClaudeWorkspace\Parakeet-Batch-Speech-To-Text\log.txt
+[2026-04-02 01:06:09] Input folder selected: C:/Users/Mongoose/Desktop/blop
+
+==================================================
+Transcription session started: 2026-04-02 01:06:35
+Input directory: C:/Users/Mongoose/Desktop/blop
+Output directory: C:/Users/Mongoose/Desktop/blop/tsr
+==================================================
+[2026-04-02 01:06:35] Loading Parakeet V3 INT8 model...
+[2026-04-02 01:06:37] Model ready — running on: CPU
+[2026-04-02 01:06:38] Processing state reset completed
+[2026-04-02 01:06:38] Processing: ParakeetV3 Narration.mp3
+[2026-04-02 01:06:38] Duration: 7.7 minutes
+[2026-04-02 01:08:00] Successfully processed: ParakeetV3 Narration.mp3
+[2026-04-02 01:08:00] Saved JSON to: ParakeetV3 Narration.json
+[2026-04-02 01:08:00] Saved text (with timestamps) to: ParakeetV3 Narration.txt
+[2026-04-02 01:08:00] Saved text (without timestamps) to: ParakeetV3 Narration_(notime).txt
+[2026-04-02 01:08:00] Saved SRT to: ParakeetV3 Narration.srt
+[2026-04-02 01:08:00] Saved WebVTT to: ParakeetV3 Narration.vtt
